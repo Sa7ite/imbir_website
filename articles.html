@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статьи | Имбирный сайт</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="img/imbir.jpg" alt="Имбирный сайт" class="logo-img">
+                <span class="logo-text">Имбирный сайт</span>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="articles.html" class="nav-link active">Статьи</a>
+                <a href="media.html" class="nav-link">Медиатека</a>
+                <a href="search.html" class="nav-link">Поиск</a>
+                <a href="about.html" class="nav-link">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <main class="content">
+            <h1>Статьи о музыке</h1>
+            
+            <div class="articles-grid">
+                <article class="article-preview" onclick="openModal('article1')">
+                    <div class="article-image">
+                        <img src="img/easylife.jpg" alt="Easy Life">
+                    </div>
+                    <div class="article-content">
+                        <h3>Easy Life</h3>
+                        <p class="article-excerpt">Британская группа, чьи песни звучат в FIFA и Fortnite.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article2')">
+                    <div class="article-image">
+                        <img src="img/dominicfike.jpg" alt="Dominic Fike">
+                    </div>
+                    <div class="article-content">
+                        <h3>Dominic Fike</h3>
+                        <p class="article-excerpt">От домашнего ареста к "Эйфории" и FIFA.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article3')">
+                    <div class="article-image">
+                        <img src="img/everyoneyouknow.jpg" alt="Everyone You Know">
+                    </div>
+                    <div class="article-content">
+                        <h3>Everyone You Know</h3>
+                        <p class="article-excerpt">Британский рэп-дуэт братьев Риса и Харви.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article4')">
+                    <div class="article-image">
+                        <img src="img/thescore.jpg" alt="The Score">
+                    </div>
+                    <div class="article-content">
+                        <h3>The Score</h3>
+                        <p class="article-excerpt">Американский инди-рок дуэт из Нью-Йорка.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article5')">
+                    <div class="article-image">
+                        <img src="img/nf.jpg" alt="NF">
+                    </div>
+                    <div class="article-content">
+                        <h3>NF</h3>
+                        <p class="article-excerpt">Американский христианский хип-хоп исполнитель.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article6')">
+                    <div class="article-image">
+                        <img src="img/oceanwisdom.jpg" alt="Ocean Wisdom">
+                    </div>
+                    <div class="article-content">
+                        <h3>Ocean Wisdom</h3>
+                        <p class="article-excerpt">Британский рэпер, известный быстрым флоу.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article7')">
+                    <div class="article-image">
+                        <img src="img/foals.jpg" alt="Foals">
+                    </div>
+                    <div class="article-content">
+                        <h3>Foals</h3>
+                        <p class="article-excerpt">Британская инди-рок группа из Оксфорда.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article8')">
+                    <div class="article-image">
+                        <img src="img/geazy.jpg" alt="G-Eazy">
+                    </div>
+                    <div class="article-content">
+                        <h3>G-Eazy</h3>
+                        <p class="article-excerpt">Американский рэпер и продюсер из Калифорнии.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article9')">
+                    <div class="article-image">
+                        <img src="img/kaleo.jpg" alt="Kaleo">
+                    </div>
+                    <div class="article-content">
+                        <h3>Kaleo</h3>
+                        <p class="article-excerpt">Исландская блюз-рок группа.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article10')">
+                    <div class="article-image">
+                        <img src="img/stillwoozy.jpg" alt="Still Woozy">
+                    </div>
+                    <div class="article-content">
+                        <h3>Still Woozy</h3>
+                        <p class="article-excerpt">Американский инди-поп музыкант.</p>
+                    </div>
+                </article>
+                
+                <article class="article-preview" onclick="openModal('article11')">
+                    <div class="article-image">
+                        <img src="img/arrestedyouth.jpg" alt="Arrested Youth">
+                    </div>
+                    <div class="article-content">
+                        <h3>Arrested Youth</h3>
+                        <p class="article-excerpt">Американский альтернативный рок проект.</p>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <!-- ВСЕ МОДАЛЬНЫЕ ОКНА (11 штук) -->
+
+    <div id="article1" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Easy Life</h2>
+                <button class="close-btn" onclick="closeModal('article1')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/easylife.jpg" alt="Easy Life" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Британская музыкальная группа. Была сформирована в 2017 году.</strong></p>
+                    
+                    <p>В ноябре 2017 года был выпущен их первый сингл "pockets", через год эта композиция попадёт в саундтрек к компьютерному спортивному симулятору FIFA 19.</p>
+                    
+                    <p>Вскоре после релиза своей первой композиции они подписывают контракт с Island Records.</p>
+                    
+                    <p>В 2021 году после выхода их первого студийного альбома "Life's a Beach" был устроен виртуальный концерт в другой популярной компьютерной игре Fortnite и через несколько месяцев песня "skeletons" с этого же альбома попала в саундтрек к уже FIFA 22.</p>
+                    
+                    <p>В 2020 году Easy Life заняли второе место в списке многообещающих артистов BBC "Sound of 2020".</p>
+                    
+                    <p><strong>На счету у группы:</strong><br>
+                    2 альбома: "Life's a Beach" и "maybe in another life.."<br>
+                    4 микстейпа и несколько синглов</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article2" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Dominic Fike</h2>
+                <button class="close-btn" onclick="closeModal('article2')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/dominicfike.jpg" alt="Dominic Fike" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Dominic Fike — американский поп исполнитель.</strong></p>
+                    
+                    <p>Началом карьеры можно считать 2017 год, когда он выпустил своё первое EP "Don't Forget About Me, Demons", которое было записано во время его домашнего ареста.</p>
+                    
+                    <p>Вскоре после, его заметили многие лейблы, и он подписал контракт с Colombia Records, как он сам говорит, для того, чтобы помочь маме нанять адвоката.</p>
+                    
+                    <p>В 2018 году EP было перевыпущено под лейблом, в том же году вышел сингл "3 Nights", который принёс артисту большую популярность, эта песня попала в топ-10 чартов Австралии, Ирландии и Британии.</p>
+                    
+                    <p>В январе 2019 года Файк объявил, что работает над альбомом. Летом того же года он выпускает три сингла: "Açai Bowl", "Rollerblades" и "Phone Numbers". Последний стал самым популярным и попал в саундтрек к FIFA 20.</p>
+                    
+                    <p>Летом 2020 года вышел его первый студийный альбом "What Could Possibly Go Wrong". В этом же году он с Halsey совместно записали песню "Dominic's Interlude".</p>
+                    
+                    <p>В 2021 году Доминик принял участие в записи "The Kiss of Venus" с Полом Маккартни для его альбома "McCartney III Imagined", а также "Die for You" совместно с Justin Bieber для его альбома "Justice".</p>
+                    
+                    <p>На данный момент Доминик Файк решил попробовать себя в роли актера и снимается в американском сериале от HBO "Эйфория".</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article3" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Everyone You Know</h2>
+                <button class="close-btn" onclick="closeModal('article3')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/everyoneyouknow.jpg" alt="Everyone You Know" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Everyone You Know — британский музыкальный дуэт, состоящий из братьев Риса и Харви из Кройдона, Южный Лондон.</strong></p>
+                    
+                    <h3>Ранние годы и начало карьеры</h3>
+                    <p>Братья начали создавать музыку в 2017 году. Их отец был диджеем, что повлияло на их музыкальный вкус.</p>
+                    
+                    <h3>Дебютный релиз</h3>
+                    <p>В 2019 году они выпустили дебютный мини-альбом "Cheer Up, Peter Pan". Сингл "She Don't Dance" стал популярным в TikTok.</p>
+                    
+                    <h3>Первый студийный альбом</h3>
+                    <p>В 2021 году вышел их первый студийный альбом "Just for the Times" на лейбле Island Records.</p>
+                    
+                    <h3>Музыкальный стиль</h3>
+                    <p>Их музыка сочетает элементы хип-хопа, инди-рока и электронной музыки.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article4" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>The Score</h2>
+                <button class="close-btn" onclick="closeModal('article4')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/thescore.jpg" alt="The Score" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>The Score — американский инди-рок дуэт из Нью-Йорка, основанный в 2015 году.</strong></p>
+                    
+                    <h3>Состав</h3>
+                    <p>Группа состоит из вокалиста Эдди Энтони и мультиинструменталиста Эдана Довера.</p>
+                    
+                    <h3>Прорыв</h3>
+                    <p>Прорывной сингл "Legend" (2017) набрал сотни миллионов прослушиваний на Spotify.</p>
+                    
+                    <h3>Дебютный альбом</h3>
+                    <p>Первый студийный альбом "Atlas" был выпущен в 2017 году.</p>
+                    
+                    <h3>Музыка в медиа</h3>
+                    <p>Их музыка часто используется в спортивных трансляциях, трейлерах фильмов и видеоиграх.</p>
+                    
+                    <h3>Последние релизы</h3>
+                    <p>В 2022 году вышел альбом "Metamorph".</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article5" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>NF</h2>
+                <button class="close-btn" onclick="closeModal('article5')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/nf.jpg" alt="NF" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>NF (Натан Джон Фойерштайн) — американский христианский хип-хоп исполнитель, рэпер и автор песен.</strong></p>
+                    
+                    <h3>Ранние годы</h3>
+                    <p>Родился 30 марта 1991 года в Гладвине, Мичиган. Начал заниматься музыкой в подростковом возрасте.</p>
+                    
+                    <h3>Начало карьеры</h3>
+                    <p>Выпустил свой первый EP "NF" в 2014 году. Подписал контракт с Capitol Christian Music Group.</p>
+                    
+                    <h3>Прорыв</h3>
+                    <p>Альбом "Perception" (2017) дебютировал на первом месте Billboard 200. Сингл "Let You Down" стал платиновым.</p>
+                    
+                    <h3>Музыкальный стиль</h3>
+                    <p>Известен эмоциональными текстами о ментальном здоровье, вере и личных проблемах.</p>
+                    
+                    <h3>Последние альбомы</h3>
+                    <p>"The Search" (2019) и "Hope" (2023) также достигли высоких позиций в чартах.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article6" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Ocean Wisdom</h2>
+                <button class="close-btn" onclick="closeModal('article6')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/oceanwisdom.jpg" alt="Ocean Wisdom" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Ocean Wisdom (Олли Уиздом) — британский рэпер из Брайтона, известный своим быстрым флоу.</strong></p>
+                    
+                    <h3>Ранние годы</h3>
+                    <p>Родился 15 марта 1992 года в Брайтоне. Начал заниматься музыкой в подростковом возрасте.</p>
+                    
+                    <h3>Начало карьеры</h3>
+                    <p>Выпустил дебютный микстейп "Splittin the Racket" в 2013 году.</p>
+                    
+                    <h3>Дебютный альбом</h3>
+                    <p>Первый студийный альбом "Chaos 93'" вышел в 2016 году на лейбле High Focus Records.</p>
+                    
+                    <h3>Рекорд скорости</h3>
+                    <p>В 2018 году установил рекорд Гиннесса как самый быстрый рэпер, прочитав 723 слова за 60 секунд.</p>
+                    
+                    <h3>Последние релизы</h3>
+                    <p>Альбомы "Big Talk" (2020) и "Stay Sane" (2022) получили положительные отзывы.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article7" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Foals</h2>
+                <button class="close-btn" onclick="closeModal('article7')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/foals.jpg" alt="Foals" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Foals — британская инди-рок группа из Оксфорда, образованная в 2005 году.</strong></p>
+                    
+                    <h3>Состав</h3>
+                    <p>Иэн Стивенс (вокал, гитара), Джимми Смит (гитара), Джек Беван (барабаны), Уолтер Джерванс (бас).</p>
+                    
+                    <h3>Дебютный альбом</h3>
+                    <p>Первый альбом "Antidotes" вышел в 2008 году и дебютировал на 3-м месте в UK Albums Chart.</p>
+                    
+                    <h3>Критический успех</h3>
+                    <p>Альбом "Holy Fire" (2013) получил номинацию на Mercury Prize. "What Went Down" (2015) дебютировал на 3-м месте в UK.</p>
+                    
+                    <h3>Награды</h3>
+                    <p>Дважды номинированы на Brit Awards. Выиграли Q Award в 2013 году.</p>
+                    
+                    <h3>Последние альбомы</h3>
+                    <p>"Everything Not Saved Will Be Lost" (2019) и "Life Is Yours" (2022).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article8" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>G-Eazy</h2>
+                <button class="close-btn" onclick="closeModal('article8')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/geazy.jpg" alt="G-Eazy" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>G-Eazy (Джеральд Эрл Гиллум) — американский рэпер, продюсер и автор песен.</strong></p>
+                    
+                    <h3>Ранние годы</h3>
+                    <p>Родился 24 мая 1989 года в Окленде, Калифорния. Начал заниматься музыкой в колледже.</p>
+                    
+                    <h3>Начало карьеры</h3>
+                    <p>Выпустил несколько микстейпов, включая "The Endless Summer" (2011), который стал вирусным.</p>
+                    
+                    <h3>Прорыв</h3>
+                    <p>Альбом "These Things Happen" (2014) дебютировал на 3-м месте Billboard 200.</p>
+                    
+                    <h3>Коммерческий успех</h3>
+                    <p>"When It's Dark Out" (2015) включал сингл "Me, Myself & I" с Бебби Рексхой, ставший платиновым.</p>
+                    
+                    <h3>Последние релизы</h3>
+                    <p>"The Beautiful & Damned" (2017) и "These Things Happen Too" (2021).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article9" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Kaleo</h2>
+                <button class="close-btn" onclick="closeModal('article9')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/kaleo.jpg" alt="Kaleo" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Kaleo — исландская блюз-рок группа, образованная в 2012 году в Рейкьявике.</strong></p>
+                    
+                    <h3>Состав</h3>
+                    <p>Йёкюльюль Йулиуссон (вокал, гитара), Давид Антон (бас), Руби Кертис (гитара, бэк-вокал).</p>
+                    
+                    <h3>Дебют</h3>
+                    <p>Первый альбом "Kaleo" вышел в 2013 году в Исландии.</p>
+                    
+                    <h3>Международный прорыв</h3>
+                    <p>Альбом "A/B" (2016) включил хиты "Way Down We Go" и "No Good", которые стали популярными на радио.</p>
+                    
+                    <h3>Саундтреки</h3>
+                    <p>Их музыка звучит в сериалах "Suits", "Orange Is the New Black" и фильмах.</p>
+                    
+                    <h3>Последний альбом</h3>
+                    <p>"Surface Sounds" был выпущен в 2021 году.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article10" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Still Woozy</h2>
+                <button class="close-btn" onclick="closeModal('article10')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/stillwoozy.jpg" alt="Still Woozy" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Still Woozy (Свен Гамскё) — американский инди-поп музыкант и продюсер.</strong></p>
+                    
+                    <h3>Ранние годы</h3>
+                    <p>Родился в 1992 году в Портленде, Орегон. Изучал джазовую гитару в колледже.</p>
+                    
+                    <h3>Начало карьеры</h3>
+                    <p>Начал выпускать музыку под именем Still Woozy в 2017 году. Первый сингл "Cooks" стал вирусным.</p>
+                    
+                    <h3>Ранние синглы</h3>
+                    <p>"Goodie Bag" (2017), "Lucy" (2018), "Habit" (2019) набрали миллионы прослушиваний на Spotify.</p>
+                    
+                    <h3>Дебютный EP</h3>
+                    <p>Первый мини-альбом "Lately" вышел в 2019 году.</p>
+                    
+                    <h3>Первый альбом</h3>
+                    <p>Дебютный студийный альбом "If This Isn't Nice, I Don't Know What Is" выпущен в 2021 году.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article11" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Arrested Youth</h2>
+                <button class="close-btn" onclick="closeModal('article11')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/arrestedyouth.jpg" alt="Arrested Youth" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Arrested Youth — американский музыкальный проект, созданный Яном Джонсоном.</strong></p>
+                    
+                    <h3>Основание</h3>
+                    <p>Проект начал в 2016 году как соло-проект Яна Джонсона.</p>
+                    
+                    <h3>Первый успех</h3>
+                    <p>Сингл "A Painting in Paris" (2017) привлёк внимание к проекту.</p>
+                    
+                    <h3>Дебютный EP</h3>
+                    <p>Первый мини-альбом "Fear" вышел в 2018 году.</p>
+                    
+                    <h3>Первый альбом</h3>
+                    <p>Дебютный студийный альбом "Nonfiction" выпущен в 2019 году.</p>
+                    
+                    <h3>Музыкальный стиль</h3>
+                    <p>Сочетает альтернативный рок, хип-хоп и поп-панк элементы.</p>
+                    
+                    <h3>Социальные темы</h3>
+                    <p>Тексты часто затрагивают темы ментального здоровья и социальных проблем.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

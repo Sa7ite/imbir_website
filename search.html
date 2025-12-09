@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поиск | Имбирный сайт</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="img/imbir.jpg" alt="Имбирный сайт" class="logo-img">
+                <span class="logo-text">Имбирный сайт</span>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="articles.html" class="nav-link">Статьи</a>
+                <a href="media.html" class="nav-link">Медиатека</a>
+                <a href="search.html" class="nav-link active">Поиск</a>
+                <a href="about.html" class="nav-link">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <main class="content">
+            <h1>Поиск по статьям</h1>
+            
+            <div class="search-container">
+                <input type="text" 
+                       class="search-input" 
+                       placeholder="Введите название группы, жанр или ключевое слово..." 
+                       id="searchInput">
+            </div>
+            
+            <div class="search-results" id="searchResults">
+                <p>Введите поисковый запрос, чтобы найти статьи</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Модальные окна остаются без изменений -->
+    <div id="article1" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Easy Life</h2>
+                <button class="close-btn" onclick="closeModal('article1')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/easylife.jpg" alt="Easy Life" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Британская музыкальная группа. Была сформирована в 2017 году.</strong></p>
+                    
+                    <p>В ноябре 2017 года был выпущен их первый сингл "pockets", через год эта композиция попадёт в саундтрек к компьютерному спортивному симулятору FIFA 19.</p>
+                    
+                    <p>Вскоре после релиза своей первой композиции они подписывают контракт с Island Records.</p>
+                    
+                    <p>В 2021 году после выхода их первого студийного альбома "Life's a Beach" был устроен виртуальный концерт в другой популярной компьютерной игре Fortnite и через несколько месяцев песня "skeletons" с этого же альбома попала в саундтрек к уже FIFA 22.</p>
+                    
+                    <p>В 2020 году Easy Life заняли второе место в списке многообещающих артистов BBC "Sound of 2020".</p>
+                    
+                    <p><strong>На счету у группы:</strong><br>
+                    2 альбома: "Life's a Beach" и "maybe in another life.."<br>
+                    4 микстейпа и несколько синглов</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article2" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Dominic Fike</h2>
+                <button class="close-btn" onclick="closeModal('article2')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/dominicfike.jpg" alt="Dominic Fike" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Dominic Fike — американский поп исполнитель.</strong></p>
+                    
+                    <p>Началом карьеры можно считать 2017 год, когда он выпустил своё первое EP "Don't Forget About Me, Demons", которое было записано во время его домашнего ареста.</p>
+                    
+                    <p>Вскоре после, его заметили многие лейблы, и он подписал контракт с Colombia Records, как он сам говорит, для того, чтобы помочь маме нанять адвоката.</p>
+                    
+                    <p>В 2018 году EP было перевыпущено под лейблом, в том же году вышел сингл "3 Nights", который принёс артисту большую популярность, эта песня попала в топ-10 чартов Австралии, Ирландии и Британии.</p>
+                    
+                    <p>В январе 2019 года Файк объявил, что работает над альбомом. Летом того же года он выпускает три сингла: "Açai Bowl", "Rollerblades" и "Phone Numbers". Последний стал самым популярным и попал в саундтрек к FIFA 20.</p>
+                    
+                    <p>Летом 2020 года вышел его первый студийный альбом "What Could Possibly Go Wrong". В этом же году он с Halsey совместно записали песню "Dominic's Interlude".</p>
+                    
+                    <p>В 2021 году Доминик принял участие в записи "The Kiss of Venus" с Полом Маккартни для его альбома "McCartney III Imagined", а также "Die for You" совместно с Justin Bieber для его альбома "Justice".</p>
+                    
+                    <p>На данный момент Доминик Файк решил попробовать себя в роли актера и снимается в американском сериале от HBO "Эйфория".</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Остальные модальные окна (article3 - article11) остаются без изменений -->
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

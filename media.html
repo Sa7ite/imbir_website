@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Медиатека | Имбирный сайт</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="img/imbir.jpg" alt="Имбирный сайт" class="logo-img">
+                <span class="logo-text">Имбирный сайт</span>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="articles.html" class="nav-link">Статьи</a>
+                <a href="media.html" class="nav-link active">Медиатека</a>
+                <a href="search.html" class="nav-link">Поиск</a>
+                <a href="about.html" class="nav-link">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container single-column">
+        <main class="content">
+            <!-- Трек дня -->
+            <section class="track-of-day">
+                <div class="section-title">
+                    <i class="fas fa-crown"></i>
+                    <h2>Трек дня по версии редакции</h2>
+                </div>
+                
+                <div class="featured-track">
+                    <div class="track-cover-large">
+                        <img src="img/tracks/dominic-fike-3nights.jpg" alt="Трек дня">
+                    </div>
+                    <div class="track-info-large">
+                        <h3>3 Nights</h3>
+                        <p class="artist">Dominic Fike</p>
+                        <p class="album">What Could Possibly Go Wrong • 2020</p>
+                        <div class="streaming-links">
+                            <a href="https://www.youtube.com/watch?v=dv13gl0a-FA" target="_blank" class="stream-link youtube">
+                                <i class="fab fa-youtube"></i> YouTube
+                            </a>
+                            <a href="https://open.spotify.com/track/1vX35e4d5XqBPCBP4tOQnF" target="_blank" class="stream-link spotify">
+                                <i class="fab fa-spotify"></i> Spotify
+                            </a>
+                            <a href="https://music.apple.com/us/album/3-nights/1528433621?i=1528433622" target="_blank" class="stream-link apple">
+                                <i class="fab fa-apple"></i> Apple Music
+                            </a>
+                            <a href="https://vk.com/audio-2000330695_456239055" target="_blank" class="stream-link vk">
+                                <i class="fab fa-vk"></i> VK Music
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Аудиоплеер -->
+            <section class="audio-player-section">
+                <div class="player-header">
+                    <i class="fas fa-headphones"></i>
+                    <h2>Плеер</h2>
+                </div>
+                
+                <div class="player-container">
+                    <div class="current-track">
+                        <div class="track-cover">
+                            <img src="img/dominicfike.jpg" alt="Текущий трек" id="currentTrackCover">
+                        </div>
+                        <div class="track-info">
+                            <h3 id="currentTrackTitle">3 Nights</h3>
+                            <p id="currentTrackArtist">Dominic Fike</p>
+                            <div class="track-meta">
+                                <span id="currentTrackAlbum">What Could Possibly Go Wrong</span>
+                                <span>•</span>
+                                <span id="currentTrackYear">2020</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="player-controls">
+                        <div class="progress-bar">
+                            <div class="progress" id="progress"></div>
+                            <div class="progress-time">
+                                <span id="currentTime">0:00</span>
+                                <span id="totalTime">3:45</span>
+                            </div>
+                        </div>
+                        
+                        <div class="control-buttons">
+                            <button class="control-btn" id="prevBtn">
+                                <i class="fas fa-step-backward"></i>
+                            </button>
+                            <button class="control-btn play-btn-large" id="playBtn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <button class="control-btn" id="nextBtn">
+                                <i class="fas fa-step-forward"></i>
+                            </button>
+                            <div class="volume-control">
+                                <i class="fas fa-volume-up" id="volumeIcon"></i>
+                                <input type="range" id="volume" min="0" max="100" value="70">
+                                <span id="volumeValue">70%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="playlist-tracks" id="playlist">
+                        <!-- Треки будут добавлены через JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Видео интервью -->
+            <section class="media-section" id="interviews">
+                <div class="section-title">
+                    <i class="fas fa-video"></i>
+                    <h2>Интервью Клипы и не только</h2>
+                </div>
+                
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/GycVxqD1D3U/maxresdefault.jpg" alt="Dominic Fike интервью">
+                            <div class="video-duration">49:37</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Dominic Fike: 'Sunburn', Family, euphoria & Fame</h3>
+                            <p>Эксклюзивное интервью для Apple Music</p>
+                            <div class="video-meta">
+                                <span><i class="far fa-eye"></i> 0.6M просмотров</span>
+                                <a href="https://youtu.be/GycVxqD1D3U?si=PZSNX33Z8mJ97PoN" target="_blank" class="watch-btn">
+                                    <i class="fab fa-youtube"></i> Смотреть
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/-dQnXExTp2w/maxresdefault.jpg" alt="Easy Life клип">
+                            <div class="video-duration">3:35</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>hard life - nightmares (official video)</h3>
+                            <p>клип на песню</p>
+                            <div class="video-meta">
+                                <span><i class="far fa-eye"></i> 14M просмотров</span>
+                                <a href="https://youtu.be/-dQnXExTp2w?si=Q_8h-ceXjxHeQt_5" target="_blank" class="watch-btn">
+                                    <i class="fab fa-youtube"></i> Смотреть
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/3Nvclo48GPI/maxresdefault.jpg" alt="NF интервью">
+                            <div class="video-duration">39:07</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>NF | In Conversation</h3>
+                            <p>Откровенный разговор с NF</p>
+                            <div class="video-meta">
+                                <span><i class="far fa-eye"></i> 2.8M просмотров</span>
+                                <a href="https://youtu.be/3Nvclo48GPI?si=aejGWxPH_4-styzB" target="_blank" class="watch-btn">
+                                    <i class="fab fa-youtube"></i> Смотреть
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://img.youtube.com/vi/qkyc4j0Et9E/maxresdefault.jpg" alt="Lofi интервью">
+                            <div class="video-duration">15:20</div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Lofi Girl: Все, что вам нужно знать о самой известной аниме девочке на YouTube</h3>
+                            <div class="video-meta">
+                                <span><i class="far fa-eye"></i> 3200 просмотров</span>
+                                <a href="https://youtu.be/qkyc4j0Et9E?si=suPJWpEIHmtK-wbP" target="_blank" class="watch-btn">
+                                    <i class="fab fa-youtube"></i> Смотреть
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+    <!-- Аудио элементы -->
+    <audio id="audioPlayer" preload="metadata">
+        <source src="audio/3nights.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио элемент.
+    </audio>
+
+    <script src="js/media.js"></script>
+</body>
+</html>

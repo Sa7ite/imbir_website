@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Имбирный сайт</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="img/imbir.jpg" alt="Имбирный сайт" class="logo-img">
+                <span class="logo-text">Имбирный сайт</span>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="articles.html" class="nav-link">Статьи</a>
+                <a href="media.html" class="nav-link">Медиатека</a>
+                <a href="search.html" class="nav-link">Поиск</a>
+                <a href="about.html" class="nav-link">О нас</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <main class="content">
+            <h1>Главная</h1>
+            
+            <section class="latest-articles" id="latest-articles">
+                <h2>Последние статьи</h2>
+                
+                <div class="articles-grid">
+                    <article class="article-preview" onclick="openModal('article2')">
+                        <div class="article-image">
+                            <img src="img/dominicfike.jpg" alt="Dominic Fike">
+                        </div>
+                        <div class="article-content">
+                            <h3>Dominic Fike</h3>
+                            <p class="article-excerpt">От домашнего ареста к "Эйфории" и FIFA.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="article-preview" onclick="openModal('article1')">
+                        <div class="article-image">
+                            <img src="img/easylife.jpg" alt="Easy Life">
+                        </div>
+                        <div class="article-content">
+                            <h3>Easy Life</h3>
+                            <p class="article-excerpt">Британская группа, чьи песни звучат в FIFA и Fortnite.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="article-preview" onclick="openModal('article3')">
+                        <div class="article-image">
+                            <img src="img/everyoneyouknow.jpg" alt="Everyone You Know">
+                        </div>
+                        <div class="article-content">
+                            <h3>Everyone You Know</h3>
+                            <p class="article-excerpt">Британский рэп-дуэт братьев Риса и Харви.</p>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="articles-button">
+                    <a href="articles.html" class="btn-all-articles">Все статьи →</a>
+                </div>
+            </section>
+            
+            <section class="magazine-feed" id="music-quotes">
+                <div class="magazine-header">
+                    <div class="magazine-title-line">
+                        <span class="magazine-line"></span>
+                        <h2>MUSIC<br>QUOTES</h2>
+                        <span class="magazine-line"></span>
+                    </div>
+                    <p class="magazine-subtitle">Высказывания, которые изменили музыку</p>
+                </div>
+                
+                <div class="feed-grid" id="magazineFeed"></div>
+                
+                <div class="magazine-controls">
+                    <div class="controls-left">
+                        <button class="control-btn prev-btn" onclick="scrollFeed(-1)">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <span class="page-counter">Страница <span id="currentPage">1</span></span>
+                        <button class="control-btn next-btn" onclick="scrollFeed(1)">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="controls-right">
+                        <button class="refresh-btn" onclick="refreshFeed()">
+                            <i class="fas fa-sync-alt"></i>
+                            Обновить ленту
+                        </button>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="updates-section" id="updates">
+                <div class="section-header">
+                    <h2><i class="fas fa-bell"></i> Последние обновления</h2>
+                    <p class="section-subtitle">Что нового на Имбирном сайте</p>
+                </div>
+                <div class="updates-list">
+                    <div class="update-item">
+                        <span class="update-date">Сегодня</span>
+                        <p>Добавлена статья о Dominic Fike</p>
+                    </div>
+                    <div class="update-item">
+                        <span class="update-date">Вчера</span>
+                        <p>Обновлена лента музыкальных цитат</p>
+                    </div>
+                    <div class="update-item">
+                        <span class="update-date">2 дня назад</span>
+                        <p>Добавлен поиск по статьям</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar-right">
+            <div class="page-navigation">
+                <h3>Навигация по странице</h3>
+                <div class="page-nav-links">
+                    <a href="#latest-articles" class="page-nav-link" data-section="latest-articles">
+                        Последние статьи
+                    </a>
+                    <a href="#music-quotes" class="page-nav-link" data-section="music-quotes">
+                        Цитаты музыкантов
+                    </a>
+                    <a href="#trending" class="page-nav-link" data-section="trending">
+                        Тренды недели
+                    </a>
+                    <a href="#updates" class="page-nav-link" data-section="updates">
+                        Последние обновления
+                    </a>
+                </div>
+            </div>
+            
+            <div class="sidebar-fun-fact">
+                <h4><i class="fas fa-music"></i> Музыкальный факт</h4>
+                <p id="funFact">Загружается...</p>
+            </div>
+        </aside>
+    </div>
+    
+    <div id="article1" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Easy Life</h2>
+                <button class="close-btn" onclick="closeModal('article1')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/easylife.jpg" alt="Easy Life" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Британская музыкальная группа. Была сформирована в 2017 году.</strong></p>
+                    
+                    <p>В ноябре 2017 года был выпущен их первый сингл "pockets", через год эта композиция попадёт в саундтрек к компьютерному спортивному симулятору FIFA 19.</p>
+                    
+                    <p>Вскоре после релиза своей первой композиции они подписывают контракт с Island Records.</p>
+                    
+                    <p>В 2021 году после выхода их первого студийного альбома "Life's a Beach" был устроен виртуальный концерт в другой популярной компьютерной игре Fortnite и через несколько месяцев песня "skeletons" с этого же альбома попала в саундтрек к уже FIFA 22.</p>
+                    
+                    <p>В 2020 году Easy Life заняли второе место в списке многообещающих артистов BBC "Sound of 2020".</p>
+                    
+                    <p><strong>На счету у группы:</strong><br>
+                    2 альбома: "Life's a Beach" и "maybe in another life.."<br>
+                    4 микстейпа и несколько синглов</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article2" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Dominic Fike</h2>
+                <button class="close-btn" onclick="closeModal('article2')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/dominicfile.jpg" alt="Dominic Fike" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Dominic Fike — американский поп исполнитель.</strong></p>
+                    
+                    <p>Началом карьеры можно считать 2017 год, когда он выпустил своё первое EP "Don't Forget About Me, Demons", которое было записано во время его домашнего ареста.</p>
+                    
+                    <p>Вскоре после, его заметили многие лейблы, и он подписал контракт с Colombia Records, как он сам говорит, для того, чтобы помочь маме нанять адвоката.</p>
+                    
+                    <p>В 2018 году EP было перевыпущено под лейблом, в том же году вышел сингл "3 Nights", который принёс артисту большую популярность, эта песня попала в топ-10 чартов Австралии, Ирландии и Британии.</p>
+                    
+                    <p>В январе 2019 года Файк объявил, что работает над альбомом. Летом того же года он выпускает три сингла: "Açai Bowl", "Rollerblades" и "Phone Numbers". Последний стал самым популярным и попал в саундтрек к FIFA 20.</p>
+                    
+                    <p>Летом 2020 года вышел его первый студийный альбом "What Could Possibly Go Wrong". В этом же году он с Halsey совместно записали песню "Dominic's Interlude".</p>
+                    
+                    <p>В 2021 году Доминик принял участие в записи "The Kiss of Venus" с Полом Маккартни для его альбома "McCartney III Imagined", а также "Die for You" совместно с Justin Bieber для его альбома "Justice".</p>
+                    
+                    <p>На данный момент Доминик Файк решил попробовать себя в роли актера и снимается в американском сериале от HBO "Эйфория".</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="article3" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Everyone You Know</h2>
+                <button class="close-btn" onclick="closeModal('article3')">×</button>
+            </div>
+            <div class="modal-body">
+                <img src="img/everyoneyouknow.jpg" alt="Everyone You Know" class="modal-image">
+                <div class="modal-text">
+                    <p><strong>Everyone You Know — британский музыкальный дуэт, состоящий из братьев Риса и Харви из Кройдона, Южный Лондон.</strong></p>
+                    
+                    <h3>Ранние годы и начало карьеры</h3>
+                    <p>Братья начали создавать музыку в 2017 году. Их отец был диджеем, что повлияло на их музыкальный вкус.</p>
+                    
+                    <h3>Дебютный релиз</h3>
+                    <p>В 2019 году они выпустили дебютный мини-альбом "Cheer Up, Peter Pan". Сингл "She Don't Dance" стал популярным в TikTok.</p>
+                    
+                    <h3>Первый студийный альбом</h3>
+                    <p>В 2021 году вышел их первый студийный альбом "Just for the Times" на лейбле Island Records.</p>
+                    
+                    <h3>Музыкальный стиль</h3>
+                    <p>Их музыка сочетает элементы хип-хопа, инди-рока и электронной музыки.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
